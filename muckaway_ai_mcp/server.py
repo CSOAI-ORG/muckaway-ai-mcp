@@ -11,7 +11,7 @@ Covers Environmental Protection Act 1990 and Duty of Care regulations.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import math
 import re
